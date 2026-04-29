@@ -1,37 +1,52 @@
-# Hi, I'm Jordan  
-I'm a Computer Science student at the University of South Florida who enjoys building things that combine AI, programming, and hands-on design.  
+#!/bin/bash
 
-I learn best by building — whether it's coding an Arduino vehicle, designing a 3D-printed model, or experimenting with AI chatbots.  
+# Jordan Martin Lopez - Portfolio & Resume Script
+# Purpose: Apply for NSF CISE REU 2026 (AI & Cybersecurity)
 
----
+# --- SYSTEM VARIABLES ---
+NAME="Jordan Martin Lopez"
+EMAIL="cristobairl.irl@gmail.com"
+MAJOR="Computer Science, University of South Florida"
+GPA="3.36"
+GRADUATION="Dec 2027"
 
-## Projects  
-Here are some of the projects I’ve worked on recently:  
+# --- COLORS FOR READABILITY ---
+GREEN='\033[0;32m'
+CYAN='\033[0;36m'
+NC='\033[0m' # No Color
 
-- [**HelloO-Plate**](https://github.com/cristobairl/HelloO-Plate) – AI chatbot concept built during HackUSF 2025 using HTML, CSS, JavaScript, and the Gemini API.  
-- [**Princess Carriage Line-Following Vehicle**](https://github.com/cristobairl/Line-Following-Princess-Carriage) – Arduino-based vehicle designed and programmed for EGN 3000L.  
-- [**3D Printing & Design Service**](#) – Custom 3D-printed models made with Autodesk Fusion 360. *(Repo coming soon.)*
+echo -e "${CYAN}Initializing Candidate Profile...${NC}"
+sleep 1
 
----
+# --- EDUCATION & ETHOS ---
+echo -e "\n${GREEN}[ EDUCATION ]${NC}"
+echo "Institution: $MAJOR"
+echo "Current GPA: $GPA"
+echo "Background: Latino in CS (Strongly motivated for diversity in research)"
 
-## Interests  
-- Artificial Intelligence and Machine Learning  
-- Embedded Systems and Arduino  
-- 3D Printing and CAD Design  
-- Web Development  
+# --- FEATURED PROJECT: PRINT LEDGER ASSISTANT (PLA) ---
+echo -e "\n${GREEN}[ FEATURED_PROJECT: Print Ledger Assistant ]${NC}"
+echo "Status: Active Deployment (USF 3D Print Lab)"
+echo "Stack: React, Node.js, Supabase, FlashForge TCP API"
+echo "Cybersecurity Features:"
+echo "  - Magnetic Card Authentication (Access Control)"
+echo "  - TCP Watchdog ('Snipe'): Terminating unauthorized print activity"
+echo "  - Real-time Telemetry: Monitoring hardware status via Port 8899"
 
----
+# --- AI & HARDWARE EXPERIENCE ---
+echo -e "\n${GREEN}[ OTHER_PROJECTS ]${NC}"
+echo "1. HelloO-Plate (HackUSF AI Assistant):"
+echo "   - Integrated Gemini API for NLP and prompt engineering"
+echo "2. Arduino Line-Following Vehicle:"
+echo "   - Programmed logic in C++ with custom CAD-designed chassis"
 
-## Tools & Languages  
-**Languages:** C, C++, Python, JavaScript, HTML, CSS  
-**Tools:** Fusion 360, Arduino IDE, Visual Studio Code, Git, GitHub  
+# --- TECHNICAL TOOLKIT ---
+echo -e "\n${GREEN}[ STACK_CHECK ]${NC}"
+echo "Languages: C, C++, Python, TypeScript, JavaScript, HTML, CSS"
+echo "Tools: Git, GitHub, VS Code, Fusion 360, Arduino IDE"
+echo "Security Interests: Secure/Trustworthy AI, Hardware Security, Adversarial AI"
 
----
-
-## Connect  
-- [LinkedIn](https://linkedin.com/in/jordan-martin-lopez)  
-- [GitHub](https://github.com/cristobairl)  
-
----
-
-Learning by building.
+# --- CONTACT ---
+echo -e "\n${CYAN}Profile Complete. Ready for REU 2026 Interview.${NC}"
+echo "Contact: $EMAIL"
+echo "GitHub: https://github.com/cristobairl"
