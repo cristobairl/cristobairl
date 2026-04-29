@@ -1,52 +1,51 @@
-#!/bin/bash
+# 🚀 Jordan Martin Lopez | Computer Science @ USF
+#
 
-# Jordan Martin Lopez - Portfolio & Resume Script
-# Purpose: Apply for NSF CISE REU 2026 (AI & Cybersecurity)
+# --- PROFILE STATUS ---
+# [Status]:   Active
+# [Major]:    Computer Science
+# [Focus]:    AI & Cybersecurity
+# [GPA]:      3.36
 
-# --- SYSTEM VARIABLES ---
-NAME="Jordan Martin Lopez"
-EMAIL="cristobairl.irl@gmail.com"
-MAJOR="Computer Science, University of South Florida"
-GPA="3.36"
-GRADUATION="Dec 2027"
+# 📖 Overview
+# I am a CS student at the University of South Florida (Exp. Dec 2027).
+# As a Latino in CS, I am focused on building secure, hardware-integrated 
+# systems and researching trustworthy AI.
 
-# --- COLORS FOR READABILITY ---
-GREEN='\033[0;32m'
-CYAN='\033[0;36m'
-NC='\033[0m' # No Color
+# 🛡️ FEATURED PROJECT: Print Ledger Assistant (PLA)
+# A kiosk-based 3D print lab management system for FlashForge fleets.
+# --------------------------------------------------------------------------
+# - 🔐 Authentication: Magnetic card swipe (HID-mode) access control.
+# - 🎯 Security: TCP Watchdog ('Snipe') aborts unauthorized print activity.
+# - 🧰 Tech Stack: React, TypeScript, Node.js, and Supabase.
+# - 📡 Interface: Direct printer control via FlashForge TCP API (Port 8899).
 
-echo -e "${CYAN}Initializing Candidate Profile...${NC}"
-sleep 1
+# ✨ OTHER PROJECTS
+# --------------------------------------------------------------------------
+# - HelloO-Plate: AI chatbot prototype using Gemini API for NLP.
+# - Princess Carriage: C++ programmed autonomous vehicle (Arduino).
+# - 3D Fab Service: CAD design and custom fabrication via Fusion 360.
 
-# --- EDUCATION & ETHOS ---
-echo -e "\n${GREEN}[ EDUCATION ]${NC}"
-echo "Institution: $MAJOR"
-echo "Current GPA: $GPA"
-echo "Background: Latino in CS (Strongly motivated for diversity in research)"
+# 📂 SYSTEM TECH STACK
+# --------------------------------------------------------------------------
+# Jordan-Martin-Lopez/
+# ├── Languages/
+# │   ├── Python (AI/Scripting), C++/C (Hardware), TypeScript (Web)
+# ├── Tools/
+# │   ├── Supabase, Gemini API, Node.js, Git, GitHub
+# └── Design/
+#     └── Fusion 360, 3D Printing, Rapid Prototyping
 
-# --- FEATURED PROJECT: PRINT LEDGER ASSISTANT (PLA) ---
-echo -e "\n${GREEN}[ FEATURED_PROJECT: Print Ledger Assistant ]${NC}"
-echo "Status: Active Deployment (USF 3D Print Lab)"
-echo "Stack: React, Node.js, Supabase, FlashForge TCP API"
-echo "Cybersecurity Features:"
-echo "  - Magnetic Card Authentication (Access Control)"
-echo "  - TCP Watchdog ('Snipe'): Terminating unauthorized print activity"
-echo "  - Real-time Telemetry: Monitoring hardware status via Port 8899"
+# 🖨️ RESEARCH INTERESTS
+# --------------------------------------------------------------------------
+# - Secure and Trustworthy AI Systems
+# - Adversarial AI and Privacy-Preserving Models
+# - Hardware Security and IoT Fleet Management
 
-# --- AI & HARDWARE EXPERIENCE ---
-echo -e "\n${GREEN}[ OTHER_PROJECTS ]${NC}"
-echo "1. HelloO-Plate (HackUSF AI Assistant):"
-echo "   - Integrated Gemini API for NLP and prompt engineering"
-echo "2. Arduino Line-Following Vehicle:"
-echo "   - Programmed logic in C++ with custom CAD-designed chassis"
+# 🤝 CONNECT
+# --------------------------------------------------------------------------
+# - Email: cristobairl.irl@gmail.com
+# - LinkedIn: linkedin.com/in/jordan-martin-lopez
+# - GitHub: @cristobairl
 
-# --- TECHNICAL TOOLKIT ---
-echo -e "\n${GREEN}[ STACK_CHECK ]${NC}"
-echo "Languages: C, C++, Python, TypeScript, JavaScript, HTML, CSS"
-echo "Tools: Git, GitHub, VS Code, Fusion 360, Arduino IDE"
-echo "Security Interests: Secure/Trustworthy AI, Hardware Security, Adversarial AI"
-
-# --- CONTACT ---
-echo -e "\n${CYAN}Profile Complete. Ready for REU 2026 Interview.${NC}"
-echo "Contact: $EMAIL"
-echo "GitHub: https://github.com/cristobairl"
+echo "Building secure systems, one line of code at a time."
