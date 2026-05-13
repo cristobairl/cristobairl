@@ -1,69 +1,48 @@
-# 🚀 Jordan Martin Lopez
-### Computer Science Undergraduate @ USF
+# Jordan Martin Lopez
+**CS Student @ USF | IoT & Embedded Systems**
+
+I build systems where hardware and software meet. My focus is IoT engineering, writing firmware, designing physical hardware, and connecting devices to full-stack applications. I like projects where something in the real world responds to code I wrote.
 
 ---
 
-## 📖 Overview
+## Projects
 
-Jordan Martin Lopez is a Computer Science major at the University of South Florida. 
-As a Latino student in CS, I am focused on building secure, hardware-integrated 
-systems and researching trustworthy AI.
+### Print Ledger Assistant
+A kiosk-based 3D printer fleet management system built solo at HackaBull 2026 in under 24 hours.
 
-- GPA: 3.36
-- Expected Graduation: December 2027
+- Communicates directly with FlashForge printer firmware over TCP (Port 8899)
+- Real-time hardware telemetry: live status and temperature monitoring
+- Automated watchdog that detects and kills unauthorized print jobs over the network
+- Magnetic card authentication with role-based access control
+- Stack: React, Node.js, Supabase
 
----
+### Princess Carriage
+An autonomous line-following vehicle built for a competitive engineering showcase.
 
-## 🛡️ Featured Project: Print Ledger Assistant (PLA)
-
-Print Ledger Assistant is a kiosk-based 3D print lab management system built 
-for FlashForge printer fleets.
-
-It provides:
-- Secure student authentication via magnetic card swipe
-- Role-based print authorization enforcement
-- Automatic prevention of unauthorized usage ("Snipe" protection)
-- Real-time hardware telemetry via Port 8899
+- Real-time IR sensor reading and motor control in C++ on Arduino
+- Custom chassis designed in Autodesk Fusion 360
+- Design lead on a multidisciplinary team
 
 ---
 
-## ✨ Technical Projects
+## Stack
 
-### 🤖 HelloO-Plate (HackUSF 2025)
-- Developed an AI chatbot using Python and Streamlit.
-- Integrated the Gemini API for natural language processing.
-- Designed custom prompt logic for specific persona generation.
-
-### 🏎️ Princess Carriage Vehicle
-- Programmed autonomous movement logic in C++ using Arduino.
-- Designed a custom vehicle body using Autodesk Fusion 360.
-- Collaborated in a multidisciplinary team for an engineering showcase.
+**Languages:** C, C++, Python, JavaScript, TypeScript, HTML/CSS  
+**Embedded & Networking:** Arduino, TCP/IP, Firmware Integration, Sensor Logic  
+**Web & Backend:** React, Node.js, Express, Supabase  
+**Tools:** Git, GitHub, VS Code, Autodesk Fusion 360  
 
 ---
 
-## 🧰 Tech Stack
+## Currently
 
-- Languages: C, C++, Python, JavaScript, HTML, CSS
-- Frameworks: React, Node.js, Express, Vite
-- Database: Supabase
-- Tools: Git, GitHub, VS Code, Fusion 360
-
----
-
-## 🛰️ Research Interests (NSF CISE REU)
-
-- Secure and Trustworthy AI Systems
-- Adversarial AI and Security
-- Privacy-Preserving AI
+- CS student at USF, expected December 2027 — GPA 3.36
+- Focused on IoT engineering and embedded systems
+- Looking for internships in software engineering and IoT
 
 ---
 
-## 🤝 Connect
+## Connect
 
-- LinkedIn: linkedin.com/in/jordan-martin-lopez
-- GitHub: github.com/cristobairl
+- LinkedIn: [linkedin.com/in/jordan-martin-lopez](https://linkedin.com/in/jordan-martin-lopez)
 - Email: cristobairl.irl@gmail.com
-
----
-
-"Learning by building. Securing by design."
